@@ -1,0 +1,401 @@
+analysis,sample,group,COMPASS
+"mortality, GSE157103",GSM4753121,Non-COVID-19,-2.6517201917627102
+"mortality, GSE157103",GSM4753122,Non-COVID-19,-0.854107537384283
+"mortality, GSE157103",GSM4753123,Non-COVID-19,-1.7866304135999953
+"mortality, GSE157103",GSM4753124,Non-COVID-19,-1.7759174004035632
+"mortality, GSE157103",GSM4753125,Non-COVID-19,-2.209642038087768
+"mortality, GSE157103",GSM4753126,Non-COVID-19,-1.121131560635939
+"mortality, GSE157103",GSM4753127,Non-COVID-19,-2.245520544621806
+"mortality, GSE157103",GSM4753128,Non-COVID-19,-1.682872036767394
+"mortality, GSE157103",GSM4753129,Non-COVID-19,-0.789176462830327
+"mortality, GSE157103",GSM4753130,Non-COVID-19,-1.9844153964980884
+"mortality, GSE157103",GSM4753131,Non-COVID-19,-2.5259286508093073
+"mortality, GSE157103",GSM4753132,Non-COVID-19,-1.9132153660401712
+"mortality, GSE157103",GSM4753133,Non-COVID-19,-2.180215555737587
+"mortality, GSE157103",GSM4753134,Non-COVID-19,-1.2968422009347864
+"mortality, GSE157103",GSM4753135,Non-COVID-19,-2.3652406891803612
+"mortality, GSE157103",GSM4753136,Non-COVID-19,-1.7417771456911144
+"mortality, GSE157103",GSM4753137,Non-COVID-19,-1.703118065443297
+"mortality, GSE157103",GSM4753138,Non-COVID-19,-1.2705889405341506
+"mortality, GSE157103",GSM4753139,Non-COVID-19,-0.4431946274655441
+"mortality, GSE157103",GSM4753140,Non-COVID-19,-0.3160802061735988
+"mortality, GSE157103",GSM4753141,Non-COVID-19,-2.553373418102706
+"mortality, GSE157103",GSM4753142,Non-COVID-19,-3.075996142036092
+"mortality, GSE157103",GSM4753143,Non-COVID-19,-3.3819670813006892
+"mortality, GSE157103",GSM4753144,Non-COVID-19,-1.3990348650635167
+"mortality, GSE157103",GSM4753145,Non-COVID-19,-3.6753782926283365
+"mortality, GSE157103",GSM4753146,Non-COVID-19,0.05634177524518669
+"mortality, GSE157103",GSM4753021,"COVID-19, ward",-0.1438112505457747
+"mortality, GSE157103",GSM4753022,"COVID-19, ward",0.09023075530815217
+"mortality, GSE157103",GSM4753023,"COVID-19, ward",-0.41963694430314835
+"mortality, GSE157103",GSM4753024,"COVID-19, ward",0.1863679217892763
+"mortality, GSE157103",GSM4753025,"COVID-19, ward",-2.448584989828127
+"mortality, GSE157103",GSM4753026,"COVID-19, ward",-0.5934556526150547
+"mortality, GSE157103",GSM4753027,"COVID-19, ward",0.30604426223593345
+"mortality, GSE157103",GSM4753031,"COVID-19, ward",1.4431995809588047
+"mortality, GSE157103",GSM4753033,"COVID-19, ward",-0.79453899168748
+"mortality, GSE157103",GSM4753036,"COVID-19, ward",1.5360269144105776
+"mortality, GSE157103",GSM4753037,"COVID-19, ward",-0.6256287866347287
+"mortality, GSE157103",GSM4753038,"COVID-19, ward",0.9167255146748641
+"mortality, GSE157103",GSM4753039,"COVID-19, ward",-0.5099727259346473
+"mortality, GSE157103",GSM4753053,"COVID-19, ward",-0.6179451345446715
+"mortality, GSE157103",GSM4753054,"COVID-19, ward",-0.6852771516357169
+"mortality, GSE157103",GSM4753055,"COVID-19, ward",-0.168274702119402
+"mortality, GSE157103",GSM4753056,"COVID-19, ward",-0.6688966710967013
+"mortality, GSE157103",GSM4753057,"COVID-19, ward",-1.5430392480301505
+"mortality, GSE157103",GSM4753071,"COVID-19, ward",-0.6840083418263668
+"mortality, GSE157103",GSM4753072,"COVID-19, ward",-2.1925956604232075
+"mortality, GSE157103",GSM4753073,"COVID-19, ward",0.8605497405381268
+"mortality, GSE157103",GSM4753075,"COVID-19, ward",1.0457607660378005
+"mortality, GSE157103",GSM4753076,"COVID-19, ward",1.1730938340784218
+"mortality, GSE157103",GSM4753077,"COVID-19, ward",-3.409412273123641
+"mortality, GSE157103",GSM4753078,"COVID-19, ward",-0.2773728992621925
+"mortality, GSE157103",GSM4753079,"COVID-19, ward",0.037756486045105564
+"mortality, GSE157103",GSM4753080,"COVID-19, ward",-0.03997428166797151
+"mortality, GSE157103",GSM4753084,"COVID-19, ward",-1.00966516022493
+"mortality, GSE157103",GSM4753085,"COVID-19, ward",-1.0581901067385429
+"mortality, GSE157103",GSM4753088,"COVID-19, ward",-0.21436946840893423
+"mortality, GSE157103",GSM4753089,"COVID-19, ward",-0.17349433975243012
+"mortality, GSE157103",GSM4753091,"COVID-19, ward",-1.1202947464078559
+"mortality, GSE157103",GSM4753092,"COVID-19, ward",0.4026821812396888
+"mortality, GSE157103",GSM4753094,"COVID-19, ward",-1.341843760625495
+"mortality, GSE157103",GSM4753097,"COVID-19, ward",-0.3050251490325028
+"mortality, GSE157103",GSM4753098,"COVID-19, ward",-0.7363437050118277
+"mortality, GSE157103",GSM4753100,"COVID-19, ward",-1.844561889935262
+"mortality, GSE157103",GSM4753101,"COVID-19, ward",-0.7026373510068419
+"mortality, GSE157103",GSM4753102,"COVID-19, ward",-0.3107246511645979
+"mortality, GSE157103",GSM4753104,"COVID-19, ward",-1.575864181298507
+"mortality, GSE157103",GSM4753106,"COVID-19, ward",0.10592766490640337
+"mortality, GSE157103",GSM4753107,"COVID-19, ward",-0.2290538161822845
+"mortality, GSE157103",GSM4753108,"COVID-19, ward",-2.146162083475908
+"mortality, GSE157103",GSM4753111,"COVID-19, ward",-2.0564896055399826
+"mortality, GSE157103",GSM4753112,"COVID-19, ward",-0.8612681567502155
+"mortality, GSE157103",GSM4753113,"COVID-19, ward",-3.8660486453955523
+"mortality, GSE157103",GSM4753115,"COVID-19, ward",0.37644863060218126
+"mortality, GSE157103",GSM4753117,"COVID-19, ward",-0.5759473090679372
+"mortality, GSE157103",GSM4753119,"COVID-19, ward",1.4907360307616178
+"mortality, GSE157103",GSM4753120,"COVID-19, ward",-1.4555747841535496
+"mortality, GSE157103",GSM4753028,"COVID-19, ICU",3.441587254331254
+"mortality, GSE157103",GSM4753029,"COVID-19, ICU",0.8096862372838577
+"mortality, GSE157103",GSM4753030,"COVID-19, ICU",2.364850732695605
+"mortality, GSE157103",GSM4753032,"COVID-19, ICU",3.1792555173653074
+"mortality, GSE157103",GSM4753034,"COVID-19, ICU",0.8811714639229908
+"mortality, GSE157103",GSM4753035,"COVID-19, ICU",0.5567496810413031
+"mortality, GSE157103",GSM4753040,"COVID-19, ICU",0.49932650749447727
+"mortality, GSE157103",GSM4753041,"COVID-19, ICU",-0.4365335527053461
+"mortality, GSE157103",GSM4753042,"COVID-19, ICU",1.653760848929226
+"mortality, GSE157103",GSM4753043,"COVID-19, ICU",1.036470590306092
+"mortality, GSE157103",GSM4753044,"COVID-19, ICU",-0.06646197884965299
+"mortality, GSE157103",GSM4753045,"COVID-19, ICU",1.2305535270719283
+"mortality, GSE157103",GSM4753046,"COVID-19, ICU",-0.17148465320489903
+"mortality, GSE157103",GSM4753047,"COVID-19, ICU",1.4831524958787454
+"mortality, GSE157103",GSM4753048,"COVID-19, ICU",-0.16191906970643555
+"mortality, GSE157103",GSM4753049,"COVID-19, ICU",0.01744678696397617
+"mortality, GSE157103",GSM4753050,"COVID-19, ICU",0.5583047898309303
+"mortality, GSE157103",GSM4753051,"COVID-19, ICU",1.0975710526112563
+"mortality, GSE157103",GSM4753052,"COVID-19, ICU",4.818922872419105
+"mortality, GSE157103",GSM4753058,"COVID-19, ICU",-0.7521690453669523
+"mortality, GSE157103",GSM4753059,"COVID-19, ICU",0.9772308932925443
+"mortality, GSE157103",GSM4753060,"COVID-19, ICU",2.01136088379031
+"mortality, GSE157103",GSM4753061,"COVID-19, ICU",-0.9936974176797598
+"mortality, GSE157103",GSM4753062,"COVID-19, ICU",0.09249008946213963
+"mortality, GSE157103",GSM4753063,"COVID-19, ICU",-0.4739380933564673
+"mortality, GSE157103",GSM4753064,"COVID-19, ICU",0.9300511645601833
+"mortality, GSE157103",GSM4753065,"COVID-19, ICU",-1.0647824954019518
+"mortality, GSE157103",GSM4753066,"COVID-19, ICU",-1.705444737416716
+"mortality, GSE157103",GSM4753067,"COVID-19, ICU",0.059155187835527256
+"mortality, GSE157103",GSM4753068,"COVID-19, ICU",0.3935944497445768
+"mortality, GSE157103",GSM4753069,"COVID-19, ICU",-1.9745824518102366
+"mortality, GSE157103",GSM4753070,"COVID-19, ICU",-0.24806475618439494
+"mortality, GSE157103",GSM4753074,"COVID-19, ICU",0.260624305850475
+"mortality, GSE157103",GSM4753081,"COVID-19, ICU",1.738553354107906
+"mortality, GSE157103",GSM4753082,"COVID-19, ICU",-0.6317421600425185
+"mortality, GSE157103",GSM4753083,"COVID-19, ICU",-1.1880875332514755
+"mortality, GSE157103",GSM4753086,"COVID-19, ICU",-1.4261366488569687
+"mortality, GSE157103",GSM4753087,"COVID-19, ICU",-0.6895656546740365
+"mortality, GSE157103",GSM4753090,"COVID-19, ICU",1.657802928122049
+"mortality, GSE157103",GSM4753093,"COVID-19, ICU",-0.10283855228192673
+"mortality, GSE157103",GSM4753095,"COVID-19, ICU",1.6717642964046986
+"mortality, GSE157103",GSM4753096,"COVID-19, ICU",-0.41748154256263437
+"mortality, GSE157103",GSM4753099,"COVID-19, ICU",-1.140873091560283
+"mortality, GSE157103",GSM4753103,"COVID-19, ICU",-3.6590812225624445
+"mortality, GSE157103",GSM4753105,"COVID-19, ICU",-0.43647244446459454
+"mortality, GSE157103",GSM4753109,"COVID-19, ICU",-0.6459771816951201
+"mortality, GSE157103",GSM4753110,"COVID-19, ICU",-0.517295956348999
+"mortality, GSE157103",GSM4753114,"COVID-19, ICU",-0.8476083792389292
+"mortality, GSE157103",GSM4753116,"COVID-19, ICU",-2.812138482740814
+"mortality, GSE157103",GSM4753118,"COVID-19, ICU",-0.906630396491993
+"mortality, GSE157103 ventilation",GSM4753022,"COVID-19, not ventilated",-0.04322931250267947
+"mortality, GSE157103 ventilation",GSM4753023,"COVID-19, not ventilated",-0.6170533315631508
+"mortality, GSE157103 ventilation",GSM4753024,"COVID-19, not ventilated",-0.052973865741912374
+"mortality, GSE157103 ventilation",GSM4753026,"COVID-19, not ventilated",-0.7044945853191154
+"mortality, GSE157103 ventilation",GSM4753027,"COVID-19, not ventilated",0.14841633235998666
+"mortality, GSE157103 ventilation",GSM4753031,"COVID-19, not ventilated",1.2396291369171806
+"mortality, GSE157103 ventilation",GSM4753033,"COVID-19, not ventilated",-0.9876790906288491
+"mortality, GSE157103 ventilation",GSM4753036,"COVID-19, not ventilated",1.3487386789645182
+"mortality, GSE157103 ventilation",GSM4753037,"COVID-19, not ventilated",-0.8087394151670713
+"mortality, GSE157103 ventilation",GSM4753038,"COVID-19, not ventilated",0.7513587154470516
+"mortality, GSE157103 ventilation",GSM4753039,"COVID-19, not ventilated",-0.7175978197481633
+"mortality, GSE157103 ventilation",GSM4753040,"COVID-19, not ventilated",0.3075950093756342
+"mortality, GSE157103 ventilation",GSM4753053,"COVID-19, not ventilated",-0.7683297080402764
+"mortality, GSE157103 ventilation",GSM4753054,"COVID-19, not ventilated",-0.8580165550699397
+"mortality, GSE157103 ventilation",GSM4753055,"COVID-19, not ventilated",-0.3277450825261094
+"mortality, GSE157103 ventilation",GSM4753057,"COVID-19, not ventilated",-1.73366915054791
+"mortality, GSE157103 ventilation",GSM4753058,"COVID-19, not ventilated",-0.9375097798277744
+"mortality, GSE157103 ventilation",GSM4753071,"COVID-19, not ventilated",-0.8251085983268178
+"mortality, GSE157103 ventilation",GSM4753073,"COVID-19, not ventilated",0.6656581564708726
+"mortality, GSE157103 ventilation",GSM4753075,"COVID-19, not ventilated",0.8605680148315247
+"mortality, GSE157103 ventilation",GSM4753076,"COVID-19, not ventilated",0.9616585666321269
+"mortality, GSE157103 ventilation",GSM4753077,"COVID-19, not ventilated",-3.509720645597785
+"mortality, GSE157103 ventilation",GSM4753078,"COVID-19, not ventilated",-0.491494911705333
+"mortality, GSE157103 ventilation",GSM4753079,"COVID-19, not ventilated",-0.11824433443816784
+"mortality, GSE157103 ventilation",GSM4753080,"COVID-19, not ventilated",-0.2593016556256147
+"mortality, GSE157103 ventilation",GSM4753081,"COVID-19, not ventilated",1.5395596332079138
+"mortality, GSE157103 ventilation",GSM4753084,"COVID-19, not ventilated",-1.1957023887045133
+"mortality, GSE157103 ventilation",GSM4753085,"COVID-19, not ventilated",-1.2485763606861455
+"mortality, GSE157103 ventilation",GSM4753087,"COVID-19, not ventilated",-0.8446370770055132
+"mortality, GSE157103 ventilation",GSM4753088,"COVID-19, not ventilated",-0.4142324832990535
+"mortality, GSE157103 ventilation",GSM4753089,"COVID-19, not ventilated",-0.4187338883501044
+"mortality, GSE157103 ventilation",GSM4753091,"COVID-19, not ventilated",-1.2878816130369217
+"mortality, GSE157103 ventilation",GSM4753092,"COVID-19, not ventilated",0.12670483239960206
+"mortality, GSE157103 ventilation",GSM4753094,"COVID-19, not ventilated",-1.5294710718246227
+"mortality, GSE157103 ventilation",GSM4753096,"COVID-19, not ventilated",-0.5886555074783456
+"mortality, GSE157103 ventilation",GSM4753097,"COVID-19, not ventilated",-0.5601993040159827
+"mortality, GSE157103 ventilation",GSM4753098,"COVID-19, not ventilated",-0.9757120370062857
+"mortality, GSE157103 ventilation",GSM4753099,"COVID-19, not ventilated",-1.268940952522125
+"mortality, GSE157103 ventilation",GSM4753100,"COVID-19, not ventilated",-2.0291927505378613
+"mortality, GSE157103 ventilation",GSM4753101,"COVID-19, not ventilated",-0.8929469840796149
+"mortality, GSE157103 ventilation",GSM4753102,"COVID-19, not ventilated",-0.4765995180110813
+"mortality, GSE157103 ventilation",GSM4753103,"COVID-19, not ventilated",-3.821455810981754
+"mortality, GSE157103 ventilation",GSM4753104,"COVID-19, not ventilated",-1.7348619610507807
+"mortality, GSE157103 ventilation",GSM4753105,"COVID-19, not ventilated",-0.6092769973346444
+"mortality, GSE157103 ventilation",GSM4753106,"COVID-19, not ventilated",-0.06916850629621579
+"mortality, GSE157103 ventilation",GSM4753107,"COVID-19, not ventilated",-0.40854869010421846
+"mortality, GSE157103 ventilation",GSM4753108,"COVID-19, not ventilated",-2.296885051769113
+"mortality, GSE157103 ventilation",GSM4753109,"COVID-19, not ventilated",-0.786180661834482
+"mortality, GSE157103 ventilation",GSM4753110,"COVID-19, not ventilated",-0.7057631316502454
+"mortality, GSE157103 ventilation",GSM4753111,"COVID-19, not ventilated",-2.2209122689326923
+"mortality, GSE157103 ventilation",GSM4753112,"COVID-19, not ventilated",-1.0202196837488733
+"mortality, GSE157103 ventilation",GSM4753113,"COVID-19, not ventilated",-3.9827010833038123
+"mortality, GSE157103 ventilation",GSM4753114,"COVID-19, not ventilated",-0.9741361970956066
+"mortality, GSE157103 ventilation",GSM4753115,"COVID-19, not ventilated",0.21550805681273205
+"mortality, GSE157103 ventilation",GSM4753116,"COVID-19, not ventilated",-2.967275573745351
+"mortality, GSE157103 ventilation",GSM4753117,"COVID-19, not ventilated",-0.7640860098916936
+"mortality, GSE157103 ventilation",GSM4753118,"COVID-19, not ventilated",-1.0544391965896796
+"mortality, GSE157103 ventilation",GSM4753120,"COVID-19, not ventilated",-1.5519240399921141
+"mortality, GSE157103 ventilation",GSM4753021,"COVID-19, ventilated",-0.3466850547480065
+"mortality, GSE157103 ventilation",GSM4753025,"COVID-19, ventilated",-2.625533389664164
+"mortality, GSE157103 ventilation",GSM4753028,"COVID-19, ventilated",3.2396457677188426
+"mortality, GSE157103 ventilation",GSM4753029,"COVID-19, ventilated",0.6433147418419047
+"mortality, GSE157103 ventilation",GSM4753030,"COVID-19, ventilated",2.16624281250419
+"mortality, GSE157103 ventilation",GSM4753032,"COVID-19, ventilated",2.937638090482799
+"mortality, GSE157103 ventilation",GSM4753034,"COVID-19, ventilated",0.681421880260494
+"mortality, GSE157103 ventilation",GSM4753035,"COVID-19, ventilated",0.3986097201850915
+"mortality, GSE157103 ventilation",GSM4753041,"COVID-19, ventilated",-0.6039997989901069
+"mortality, GSE157103 ventilation",GSM4753042,"COVID-19, ventilated",1.4846388719300787
+"mortality, GSE157103 ventilation",GSM4753043,"COVID-19, ventilated",0.8700264559633998
+"mortality, GSE157103 ventilation",GSM4753044,"COVID-19, ventilated",-0.24786937504126594
+"mortality, GSE157103 ventilation",GSM4753045,"COVID-19, ventilated",1.0993428935893048
+"mortality, GSE157103 ventilation",GSM4753046,"COVID-19, ventilated",-0.38375090602691425
+"mortality, GSE157103 ventilation",GSM4753047,"COVID-19, ventilated",1.3032738508260584
+"mortality, GSE157103 ventilation",GSM4753048,"COVID-19, ventilated",-0.3563816841697153
+"mortality, GSE157103 ventilation",GSM4753049,"COVID-19, ventilated",-0.2028443415835679
+"mortality, GSE157103 ventilation",GSM4753050,"COVID-19, ventilated",0.33921730847803555
+"mortality, GSE157103 ventilation",GSM4753051,"COVID-19, ventilated",0.9468706082131484
+"mortality, GSE157103 ventilation",GSM4753052,"COVID-19, ventilated",4.6150613111062135
+"mortality, GSE157103 ventilation",GSM4753056,"COVID-19, ventilated",-0.8315383759118398
+"mortality, GSE157103 ventilation",GSM4753059,"COVID-19, ventilated",0.8215871578957246
+"mortality, GSE157103 ventilation",GSM4753060,"COVID-19, ventilated",1.8186275494843125
+"mortality, GSE157103 ventilation",GSM4753061,"COVID-19, ventilated",-1.153827013708961
+"mortality, GSE157103 ventilation",GSM4753062,"COVID-19, ventilated",-0.0704575366142326
+"mortality, GSE157103 ventilation",GSM4753063,"COVID-19, ventilated",-0.5938322941059068
+"mortality, GSE157103 ventilation",GSM4753064,"COVID-19, ventilated",0.7224293048121403
+"mortality, GSE157103 ventilation",GSM4753065,"COVID-19, ventilated",-1.2574723330394357
+"mortality, GSE157103 ventilation",GSM4753066,"COVID-19, ventilated",-1.872221082310724
+"mortality, GSE157103 ventilation",GSM4753067,"COVID-19, ventilated",-0.13004906215593864
+"mortality, GSE157103 ventilation",GSM4753068,"COVID-19, ventilated",0.29306736347973766
+"mortality, GSE157103 ventilation",GSM4753069,"COVID-19, ventilated",-2.095656959620687
+"mortality, GSE157103 ventilation",GSM4753070,"COVID-19, ventilated",-0.3889628167747523
+"mortality, GSE157103 ventilation",GSM4753072,"COVID-19, ventilated",-2.370979203443172
+"mortality, GSE157103 ventilation",GSM4753074,"COVID-19, ventilated",0.1029497226264679
+"mortality, GSE157103 ventilation",GSM4753082,"COVID-19, ventilated",-0.8141513337504003
+"mortality, GSE157103 ventilation",GSM4753083,"COVID-19, ventilated",-1.3537082773728524
+"mortality, GSE157103 ventilation",GSM4753086,"COVID-19, ventilated",-1.5544994507032244
+"mortality, GSE157103 ventilation",GSM4753090,"COVID-19, ventilated",1.4788995305270498
+"mortality, GSE157103 ventilation",GSM4753093,"COVID-19, ventilated",-0.24078780593748825
+"mortality, GSE157103 ventilation",GSM4753095,"COVID-19, ventilated",1.426758857853859
+"mortality, GSE157103 ventilation",GSM4753119,"COVID-19, ventilated",1.329203349270763
+"infliximab, GSE23597 week 0 by week-30 response",GSM578715,Responder,-1.2449512409697774
+"infliximab, GSE23597 week 0 by week-30 response",GSM578722,Responder,-1.8156378634369539
+"infliximab, GSE23597 week 0 by week-30 response",GSM578731,Responder,-1.8223483877090914
+"infliximab, GSE23597 week 0 by week-30 response",GSM578739,Responder,2.4503179221984057
+"infliximab, GSE23597 week 0 by week-30 response",GSM578740,Responder,0.6766273973996635
+"infliximab, GSE23597 week 0 by week-30 response",GSM578741,Responder,1.3264897291371236
+"infliximab, GSE23597 week 0 by week-30 response",GSM578745,Responder,-1.714937887424698
+"infliximab, GSE23597 week 0 by week-30 response",GSM578748,Responder,-1.8778149010073057
+"infliximab, GSE23597 week 0 by week-30 response",GSM578751,Responder,0.016209394199244873
+"infliximab, GSE23597 week 0 by week-30 response",GSM578757,Responder,2.878107053580302
+"infliximab, GSE23597 week 0 by week-30 response",GSM578762,Responder,-0.8133548867152162
+"infliximab, GSE23597 week 0 by week-30 response",GSM578764,Responder,-1.2469586979152523
+"infliximab, GSE23597 week 0 by week-30 response",GSM578768,Responder,-2.0844464381841283
+"infliximab, GSE23597 week 0 by week-30 response",GSM578776,Responder,-1.8190174020398397
+"infliximab, GSE23597 week 0 by week-30 response",GSM578797,Responder,-0.5714829076071852
+"infliximab, GSE23597 week 0 by week-30 response",GSM578800,Responder,-2.495179925539004
+"infliximab, GSE23597 week 0 by week-30 response",GSM578804,Responder,0.4601603977561155
+"infliximab, GSE23597 week 0 by week-30 response",GSM578811,Responder,-1.4186820130168933
+"infliximab, GSE23597 week 0 by week-30 response",GSM578713,Non-responder,2.4970026237373784
+"infliximab, GSE23597 week 0 by week-30 response",GSM578718,Non-responder,-0.6469408537042424
+"infliximab, GSE23597 week 0 by week-30 response",GSM578720,Non-responder,0.19838163123336153
+"infliximab, GSE23597 week 0 by week-30 response",GSM578734,Non-responder,-0.42326107925712514
+"infliximab, GSE23597 week 0 by week-30 response",GSM578737,Non-responder,-0.8408291131612663
+"infliximab, GSE23597 week 0 by week-30 response",GSM578743,Non-responder,-2.046695098911102
+"infliximab, GSE23597 week 0 by week-30 response",GSM578779,Non-responder,2.5913013857561533
+"infliximab, GSE23597 week 0 by week-30 response",GSM578782,Non-responder,1.2414866137917877
+"infliximab, GSE23597 week 0 by week-30 response",GSM578788,Non-responder,0.6190574521943852
+"infliximab, GSE23597 week 0 by week-30 response",GSM578790,Non-responder,0.712349942526625
+"infliximab, GSE23597 week 0 by week-30 response",GSM578792,Non-responder,0.4031777123542493
+"infliximab, GSE23597 week 0 by week-30 response",GSM578807,Non-responder,1.5368062123539852
+"infliximab, GSE23597 week 0 by week-30 response",GSM578815,Non-responder,-1.900926345181581
+"infliximab, GSE23597 week 0 by week-30 response",GSM578821,Non-responder,-0.4718517578738978
+"infliximab, GSE23597 week 8",GSM578716,Responder,-1.047334907941718
+"infliximab, GSE23597 week 8",GSM578719,Responder,-1.8708150940805703
+"infliximab, GSE23597 week 8",GSM578721,Responder,-1.3867991683702519
+"infliximab, GSE23597 week 8",GSM578732,Responder,-2.0704004355899523
+"infliximab, GSE23597 week 8",GSM578735,Responder,-1.4363856856204724
+"infliximab, GSE23597 week 8",GSM578742,Responder,1.3286754317319538
+"infliximab, GSE23597 week 8",GSM578744,Responder,-0.4939547818483863
+"infliximab, GSE23597 week 8",GSM578746,Responder,-0.476116205593089
+"infliximab, GSE23597 week 8",GSM578749,Responder,-1.3570254377641748
+"infliximab, GSE23597 week 8",GSM578752,Responder,-0.9489285511205167
+"infliximab, GSE23597 week 8",GSM578766,Responder,-1.3436382159167344
+"infliximab, GSE23597 week 8",GSM578769,Responder,-1.388661390269545
+"infliximab, GSE23597 week 8",GSM578777,Responder,-2.157902680863029
+"infliximab, GSE23597 week 8",GSM578791,Responder,-1.0464670878609956
+"infliximab, GSE23597 week 8",GSM578798,Responder,-1.9413206386147195
+"infliximab, GSE23597 week 8",GSM578801,Responder,-1.9880278040304593
+"infliximab, GSE23597 week 8",GSM578805,Responder,-1.1158180577619596
+"infliximab, GSE23597 week 8",GSM578808,Responder,1.0234036606844894
+"infliximab, GSE23597 week 8",GSM578809,Responder,-1.1396650567664555
+"infliximab, GSE23597 week 8",GSM578816,Responder,0.9556330079067258
+"infliximab, GSE23597 week 8",GSM578714,Non-responder,1.9292375662523094
+"infliximab, GSE23597 week 8",GSM578738,Non-responder,-0.033360049010338205
+"infliximab, GSE23597 week 8",GSM578758,Non-responder,1.0051114917808954
+"infliximab, GSE23597 week 8",GSM578780,Non-responder,2.4348436898873196
+"infliximab, GSE23597 week 8",GSM578783,Non-responder,1.4423453861012636
+"infliximab, GSE23597 week 8",GSM578789,Non-responder,1.1531583359627926
+"infliximab, GSE23597 week 8",GSM578793,Non-responder,2.850824448223591
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64142,Non-responder,-1.2385258752178783
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64163,Non-responder,1.1997683572778535
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64164,Non-responder,0.504273887138819
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64169,Non-responder,-0.6432776361360597
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64170,Non-responder,-0.16221016757189388
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64179,Non-responder,-0.45498701992889845
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64184,Non-responder,-0.15411825273478288
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64204,Non-responder,-0.9959546641141699
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64207,Non-responder,0.38801708040440447
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64211,Non-responder,0.9951382949297092
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64212,Non-responder,0.5911297220531411
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64223,Non-responder,-0.024504442418469156
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64224,Non-responder,-0.6344982398157851
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64145,Responder,-0.38927742413006783
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64146,Responder,-0.5007111871730106
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64156,Responder,-1.375039477687456
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64160,Responder,-1.6811657321515465
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64161,Responder,-1.6811657321515465
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64162,Responder,0.40811761717014294
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64182,Responder,-1.1496835049935887
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64189,Responder,-0.06916651457723932
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64200,Responder,-0.6637817488277663
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64201,Responder,-0.9565331342685811
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64215,Responder,-1.0778831812392409
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64227,Responder,0.09094347291112242
+"vedolizumab, GSE234736 pre-treatment inflamed colon",lib64228,Responder,-1.0202598578256383
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64141,Non-responder,-1.1499561950791786
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64142,Non-responder,-1.3416452163555534
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64163,Non-responder,0.9446525677828317
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64164,Non-responder,0.26451636137874684
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64169,Non-responder,-0.7501577295045614
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64170,Non-responder,-0.287198468536818
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64171,Non-responder,-1.1485702617135207
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64178,Non-responder,-0.5652828806093375
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64179,Non-responder,-0.5630567251407497
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64184,Non-responder,-0.2843419952907231
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64185,Non-responder,1.6578234933728193
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64194,Non-responder,-0.4184869224112266
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64195,Non-responder,-0.99239289557095
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64196,Non-responder,-0.3041530357309451
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64203,Non-responder,0.019958933113394278
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64204,Non-responder,-1.1089603183689851
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64208,Non-responder,-1.7814884941141476
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64207,Non-responder,0.1359228449461453
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64211,Non-responder,0.7862669351493927
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64212,Non-responder,0.431822211647283
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64223,Non-responder,-0.17494391637423878
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64224,Non-responder,-0.7732046198618789
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64145,Responder,-0.5378403810830894
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64146,Responder,-0.6195610488226818
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64155,Responder,0.495742698226335
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64156,Responder,-1.4772963318804955
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64159,Responder,0.9575353787698189
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64160,Responder,-1.7814884941141476
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64161,Responder,-1.7814884941141476
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64162,Responder,0.21359113166646332
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64183,Responder,0.9499845398785371
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64182,Responder,-1.2533641483243259
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64189,Responder,-0.2579471181145717
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64188,Responder,-0.9082754023590531
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64200,Responder,-0.7924979413057036
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64199,Responder,-1.0152376972148773
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64202,Responder,-1.0812052380590131
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64201,Responder,-1.070268460066003
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64215,Responder,-1.190956309856405
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64216,Responder,-0.4245535423817338
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64219,Responder,-1.0749164500174206
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64220,Responder,-1.3930344706096758
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64221,Responder,0.430230165824466
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64222,Responder,-0.9413215428854662
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64227,Responder,-0.15334135180890404
+"vedolizumab, GSE234736 all pre-treatment biopsies",lib64228,Responder,-1.1247581940748115
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64144,Non-responder,-0.613737052385119
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64143,Non-responder,-1.2228556501853804
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64165,Non-responder,0.9218258095663211
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64166,Non-responder,-0.4179006772374882
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64173,Non-responder,-1.3723453517797033
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64174,Non-responder,-0.3089069065142711
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64175,Non-responder,-1.749663106707263
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64176,Non-responder,-1.1659395043235643
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64177,Non-responder,-1.948679071502906
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64187,Non-responder,0.41484622482956596
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64186,Non-responder,0.18420251291860695
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64197,Non-responder,-0.9487943282375444
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64198,Non-responder,-1.0684635459984693
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64206,Non-responder,-0.0731020350518741
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64205,Non-responder,-0.5845580843755065
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64209,Non-responder,-1.3700181437425643
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64210,Non-responder,-1.948679071502906
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64213,Non-responder,-0.8602485345108253
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64214,Non-responder,0.03420684664791591
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64226,Non-responder,-0.6257248623581064
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64225,Non-responder,-0.2815279134173565
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64234,Non-responder,-0.08012507240409764
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64235,Non-responder,-0.6532880346501987
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64233,Non-responder,-1.68367865355306
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64236,Non-responder,-1.3912118349268259
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64147,Responder,0.40677336876122133
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64148,Responder,-0.22915133263487053
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64158,Responder,-0.6270135606876499
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64157,Responder,-1.5954573757070354
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64168,Responder,-0.18434782521159798
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64167,Responder,-0.2338903734485705
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64180,Responder,-0.04959113648795303
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64181,Responder,0.6469121349236157
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64190,Responder,-0.9746955795815802
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64191,Responder,-0.3736501502207783
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64192,Responder,-0.3157063052001596
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64193,Responder,0.16476413750074964
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64217,Responder,-0.853915589615876
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64218,Responder,-0.8614083362053134
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64229,Responder,-1.2157011451681972
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64230,Responder,-1.3819237741755133
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64232,Responder,-0.8764499198335491
+"vedolizumab, GSE234736 all on-treatment biopsies",lib64231,Responder,-1.0309232318163715

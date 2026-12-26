@@ -1,0 +1,7 @@
+Sample	Group
+Xenograft_PF_treated_F1_S40	Treated
+Xenograft_PF_treated_F2_S36	Treated
+Xenograft_control_C1_S15	Control
+Xenograft_PF_treated_F3_S50	Treated
+Xenograft_control_C2_S5	Control
+Xenograft_control_C3_S52	Control

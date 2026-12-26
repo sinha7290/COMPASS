@@ -1,0 +1,16 @@
+Sample	Group
+Sensetive_C1	Control
+Sensetive_C2	Control
+Sensetive_C3	Control
+Sensetive_C4	Control
+Sensetive_C5	Control
+Sensetive_C6	Control
+Sensetive_C7	Control
+Sensetive_C8	Control
+Sensetive_T1	Treated
+Sensetive_T2	Treated
+Sensetive_T3	Treated
+Sensetive_T4	Treated
+Sensetive_T5	Treated
+Sensetive_T6	Treated
+Sensetive_T7	Treated

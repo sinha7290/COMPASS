@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "If you use COMPASS, please cite the paper and this archived copy."
+type: software
+title: "COMPASS: notebooks, data and scores for cross-cohort projection of gene signatures as digital biomarkers"
+abstract: >-
+  COMPASS (COMPosite Activity Scoring System) projects signed gene signatures onto transcriptomic
+  data and returns one interpretable score per sample, without training on outcomes. This archive
+  holds the notebooks that reproduce the figures and supplementary tables of the paper "COMPASS
+  enables cross-cohort projection of gene signatures as digital biomarkers", the data they read,
+  the COMPASS scores of every analysis, the software dependencies and the instructions to run
+  them. The function that calculates the score is not included; the web application
+  (https://compass.health.ucsd.edu/) scores new data.
+authors:
+  - family-names: Sinha
+    given-names: Saptarshi
+    affiliation: University of California San Diego
+    orcid: "https://orcid.org/0000-0002-4100-5727"
+  - family-names: Bhattacharjee
+    given-names: Rishav
+    affiliation: University of California San Diego
+  - family-names: Parthasarathy
+    given-names: Pooja
+    affiliation: University of California San Diego
+  - family-names: Ghosh
+    given-names: Pradipta
+    affiliation: University of California San Diego
+    orcid: "https://orcid.org/0000-0002-8917-3201"
+doi: "10.5281/zenodo.25651676"
+license-url: "https://github.com/sinha7290/COMPASS/blob/main/LICENSE"
+repository-code: "https://github.com/sinha7290/COMPASS"
+url: "https://compass.health.ucsd.edu/"
+keywords:
+  - gene signatures
+  - transcriptomics
+  - digital biomarkers
+  - gene-signature scoring
+  - signature transportability
+  - survival analysis
+  - StepMiner
+preferred-citation:
+  type: article
+  title: "COMPASS enables cross-cohort projection of gene signatures as digital biomarkers"
+  status: submitted
+  authors:
+    - family-names: Sinha
+      given-names: Saptarshi
+      affiliation: University of California San Diego
+      orcid: "https://orcid.org/0000-0002-4100-5727"
+    - family-names: Bhattacharjee
+      given-names: Rishav
+      affiliation: University of California San Diego
+    - family-names: Parthasarathy
+      given-names: Pooja
+      affiliation: University of California San Diego
+    - family-names: Ghosh
+      given-names: Pradipta
+      affiliation: University of California San Diego
+      orcid: "https://orcid.org/0000-0002-8917-3201"

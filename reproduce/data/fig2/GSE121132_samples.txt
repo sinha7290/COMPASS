@@ -1,0 +1,7 @@
+Sample	Group
+Control_1	Control
+Control_2	Control
+Control_3	Control
+Grp78KO_1	Grp78 KO
+Grp78KO_2	Grp78 KO
+Grp78KO_3	Grp78 KO

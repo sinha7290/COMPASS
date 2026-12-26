@@ -1,0 +1,9 @@
+Gene	Weight
+BIRC5	1
+UBE2C	1
+DHCR7	1
+RBBP8	-1
+IL6ST	-1
+AZGP1	-1
+MGP	-1
+STC2	-1

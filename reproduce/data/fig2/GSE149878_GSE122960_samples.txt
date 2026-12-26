@@ -1,0 +1,22 @@
+Sample	Group	Series
+HP_01	Other lung disease (not compared)	GSE122960
+Donor_06	Donor	GSE122960
+Donor_05	Donor	GSE122960
+IPF_02	IPF	GSE122960
+Donor_08	Donor	GSE122960
+Myositis_ILD_01	Other lung disease (not compared)	GSE122960
+IPF_01	IPF	GSE122960
+Donor_01	Donor	GSE122960
+Donor_02	Donor	GSE122960
+Donor_03	Donor	GSE122960
+Cryobiopsy	Other lung disease (not compared)	GSE122960
+SSc-ILD_02	Other lung disease (not compared)	GSE122960
+IPF_03	IPF	GSE122960
+SSc-ILD_01	Other lung disease (not compared)	GSE122960
+Donor_07	Donor	GSE122960
+Donor_04	Donor	GSE122960
+IPF_04	IPF	GSE122960
+Severe COVID-19	COVID-19	GSE149878
+Severe COVID-19.1	COVID-19	GSE149878
+Severe COVID-19.2	COVID-19	GSE149878
+Severe COVID-19.3	COVID-19	GSE149878

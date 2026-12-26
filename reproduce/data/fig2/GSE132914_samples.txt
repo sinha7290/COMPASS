@@ -1,0 +1,7 @@
+Sample	Group
+control	Donor
+control.1	Donor
+control.2	Donor
+IPF	IPF
+IPF.1	IPF
+IPF.2	IPF

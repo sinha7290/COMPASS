@@ -1,0 +1,5 @@
+Gene	Weight
+PIWIL1	1
+MAATS1	1
+RGS13	1
+DCHS2	1

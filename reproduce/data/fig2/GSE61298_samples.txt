@@ -1,0 +1,22 @@
+Sample	Lineage	Group
+GM-CSF Mϕ, mock-activated (control) for 2d, biological rep 1	GM-CSF	Control
+GM-CSF Mϕ, activated with 100ng/ml LPS +25 ng/ml IFNγ for 2d, biological rep 1	GM-CSF	LPS+IFNγ
+GM-CSF Mϕ, activated with 20 ng/ml IL-4 for 2d, biological rep 1	GM-CSF	IL-4
+M-CSF Mϕ, mock-activated (control) for 2d, biological rep 1	M-CSF	Control
+M-CSF Mϕ, activated with 100ng/ml LPS +25 ng/ml IFNγ for 2d, biological rep 1	M-CSF	LPS+IFNγ
+M-CSF Mϕ, activated with 20 ng/ml IL-4 for 2d, biological rep 1	M-CSF	IL-4
+M-CSF Mϕ, activated with 20 ng/ml IL-10 for 2d, biological rep 1	M-CSF	IL-10
+GM-CSF Mϕ, mock-activated (control) for 2d, biological rep 2	GM-CSF	Control
+GM-CSF Mϕ, activated with 100ng/ml LPS +25 ng/ml IFNγ for 2d, biological rep 2	GM-CSF	LPS+IFNγ
+GM-CSF Mϕ, activated with 20 ng/ml IL-4 for 2d, biological rep 2	GM-CSF	IL-4
+M-CSF Mϕ, mock-activated (control) for 2d, biological rep 2	M-CSF	Control
+M-CSF Mϕ, activated with 100ng/ml LPS +25 ng/ml IFNγ for 2d, biological rep 2	M-CSF	LPS+IFNγ
+M-CSF Mϕ, activated with 20 ng/ml IL-4 for 2d, biological rep 2	M-CSF	IL-4
+M-CSF Mϕ, activated with 20 ng/ml IL-10 for 2d, biological rep 2	M-CSF	IL-10
+GM-CSF Mϕ, mock-activated (control) for 2d, biological rep 3	GM-CSF	Control
+GM-CSF Mϕ, activated with 100ng/ml LPS +25 ng/ml IFNγ for 2d, biological rep 3	GM-CSF	LPS+IFNγ
+GM-CSF Mϕ, activated with 20 ng/ml IL-4 for 2d, biological rep 3	GM-CSF	IL-4
+M-CSF Mϕ, mock-activated (control) for 2d, biological rep 3	M-CSF	Control
+M-CSF Mϕ, activated with 100ng/ml LPS +25 ng/ml IFNγ for 2d, biological rep 3	M-CSF	LPS+IFNγ
+M-CSF Mϕ, activated with 20 ng/ml IL-4 for 2d, biological rep 3	M-CSF	IL-4
+M-CSF Mϕ, activated with 20 ng/ml IL-10 for 2d, biological rep 3	M-CSF	IL-10

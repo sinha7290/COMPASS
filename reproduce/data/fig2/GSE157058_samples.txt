@@ -1,0 +1,9 @@
+Sample	Group
+3-2_ham_S91_L004	Infected
+3-4_ham_S92_L004	Infected
+3-6_ham_S93_L004	Infected
+4-2_ham_S94_L004	Infected
+4-5_ham_S95_L004	Infected
+4-6_ham_S96_L004	Infected
+UN_CT_1_ham_S89_L004	Uninfected
+UN_CT_3_ham_S90_L004	Uninfected

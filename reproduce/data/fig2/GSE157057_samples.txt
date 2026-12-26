@@ -1,0 +1,11 @@
+Sample	Group
+I1	Infected
+I2	Infected
+U1	Uninfected
+U2	Uninfected
+I3	Infected
+I4	Infected
+U3	Uninfected
+U4	Uninfected
+I5	Infected
+U5	Uninfected
